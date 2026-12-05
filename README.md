@@ -1,1 +1,1 @@
-# Pokemon_Popularity_effeciveness_analysis
+# Pokemon_Popularity_effectiveness_analysis
